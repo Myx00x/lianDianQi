@@ -44,6 +44,8 @@ lianDianQi/
 
 ## 快速开始
 
+Windows 安装包见 [Releases](https://github.com/Myx00x/lianDianQi/releases)，安装无需管理员权限。
+
 环境：Windows 10/11 x64、Python 3.12+（含 tkinter）。
 
 ```powershell
@@ -64,7 +66,7 @@ cd .\源码\build
 ..\..\venv\Scripts\pyinstaller .\连点器.spec
 ```
 
-产物在 `源码\build\dist\`。安装包脚本/产物不在仓库内。
+产物在 `源码\build\dist\`。安装包脚本/产物不在仓库内，发布版见 [Releases](https://github.com/Myx00x/lianDianQi/releases)。
 
 ## 测试
 
