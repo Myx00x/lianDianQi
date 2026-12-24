@@ -1,0 +1,6 @@
+# 运行依赖（Windows 10/11 x64，Python 3.12+）
+numpy==2.5.4
+pillow==13.0.0
+py7zr==1.1.4
+pystray==0.19.5
+winsdk==1.0.0b10

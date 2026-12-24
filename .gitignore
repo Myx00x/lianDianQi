@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.log
+*.bak
+*.tmp
+build/
+dist/
+config.json
+hold.log
+run.log
+.env
+.venv/
+venv/
